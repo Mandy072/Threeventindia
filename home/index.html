@@ -45,7 +45,6 @@
       <div class="container-page site-header__bar">
         <a href="/home/" class="logo" aria-label="ThreeventIndia home"><span class="logo__main">Threevent</span><span class="logo__accent">India</span></a>
         <nav class="site-nav" aria-label="Main"><a href="/home/" class="site-nav__link" aria-current="page">Home</a><a href="/categories/" class="site-nav__link">Categories</a><a href="/contact/" class="site-nav__link">Contact Us</a></nav>
-        <div class="site-header__cta"><a href="/contact/" class="btn btn--charcoal btn--lg">Get In Touch</a></div>
         <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
           <svg class="icon icon-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg><svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
         </button>
@@ -66,10 +65,34 @@
             <p class="eyebrow eyebrow--gold">Weddings · Celebrations · Events</p>
             <h1 class="hero__title">Making Every Celebration <em>Extraordinary.</em></h1>
             <p class="hero__text">ThreeventIndia brings together India's finest flower decorators, photographers and mandap specialists — connecting you with trusted professionals who turn your special day into a lifelong memory.</p>
-            <div class="hero__actions">
-              <a href="/categories/" class="btn btn--hero btn--xl">Explore Categories <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-              <a href="/contact/" class="btn btn--hero-outline btn--xl">Contact Us</a>
-            </div>
+            <form class="hero__search" action="/categories/" method="get" role="search" aria-label="Search services">
+              <svg class="icon hero__search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <input type="search" name="q" class="hero__search-input" placeholder="Search decorators, photographers, mandap…" aria-label="Search services" autocomplete="off">
+              <button type="submit" class="hero__search-btn">Search</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="cat-tiles">
+        <div class="container-page">
+          <div class="cat-tiles__head">
+            <p class="eyebrow">12 categories</p>
+            <h2 class="cat-tiles__title">Everything for your celebration, in one place</h2>
+          </div>
+          <div class="cat-tiles__grid">
+            <a href="/categories/#beauty-makeup" class="cat-tile"><span class="cat-tile__icon"><img src="/assets/icons/3d/beauty-makeup.png" alt="" width="128" height="128" loading="lazy" decoding="async"></span><span class="cat-tile__name">Beauty &amp; Makeup</span></a>
+            <a href="/categories/#music-entertainment" class="cat-tile"><span class="cat-tile__icon"><img src="/assets/icons/3d/music-entertainment.png" alt="" width="128" height="128" loading="lazy" decoding="async"></span><span class="cat-tile__name">Music &amp; Entertainment</span></a>
+            <a href="/categories/#photography-videography" class="cat-tile"><span class="cat-tile__icon"><img src="/assets/icons/3d/photography-videography.png" alt="" width="128" height="128" loading="lazy" decoding="async"></span><span class="cat-tile__name">Photography &amp; Videography</span></a>
+            <a href="/categories/#decoration-event-styling" class="cat-tile"><span class="cat-tile__icon"><img src="/assets/icons/3d/decoration-event-styling.png" alt="" width="128" height="128" loading="lazy" decoding="async"></span><span class="cat-tile__name">Decoration &amp; Event Styling</span></a>
+            <a href="/categories/#food-catering" class="cat-tile"><span class="cat-tile__icon"><img src="/assets/icons/3d/food-catering.png" alt="" width="128" height="128" loading="lazy" decoding="async"></span><span class="cat-tile__name">Food &amp; Catering Services</span></a>
+            <a href="/categories/#wedding-special" class="cat-tile"><span class="cat-tile__icon"><img src="/assets/icons/3d/wedding-special.png" alt="" width="128" height="128" loading="lazy" decoding="async"></span><span class="cat-tile__name">Wedding Special</span></a>
+            <a href="/categories/#rental-services" class="cat-tile"><span class="cat-tile__icon"><img src="/assets/icons/3d/rental-services.png" alt="" width="128" height="128" loading="lazy" decoding="async"></span><span class="cat-tile__name">Rental Services</span></a>
+            <a href="/categories/#event-staff" class="cat-tile"><span class="cat-tile__icon"><img src="/assets/icons/3d/event-staff.png" alt="" width="128" height="128" loading="lazy" decoding="async"></span><span class="cat-tile__name">Event Staff</span></a>
+            <a href="/categories/#transport" class="cat-tile"><span class="cat-tile__icon"><img src="/assets/icons/3d/transport.png" alt="" width="128" height="128" loading="lazy" decoding="async"></span><span class="cat-tile__name">Transport</span></a>
+            <a href="/categories/#venue-hotels" class="cat-tile"><span class="cat-tile__icon"><img src="/assets/icons/3d/venue-hotels.png" alt="" width="128" height="128" loading="lazy" decoding="async"></span><span class="cat-tile__name">Venue and Hotels</span></a>
+            <a href="/categories/#creative-other-services" class="cat-tile"><span class="cat-tile__icon"><img src="/assets/icons/3d/creative-other-services.png" alt="" width="128" height="128" loading="lazy" decoding="async"></span><span class="cat-tile__name">Creative &amp; Other Services</span></a>
+            <a href="/categories/#event-management-company" class="cat-tile"><span class="cat-tile__icon"><img src="/assets/icons/3d/event-management-company.png" alt="" width="128" height="128" loading="lazy" decoding="async"></span><span class="cat-tile__name">Event Management Company</span></a>
           </div>
         </div>
       </section>
