@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Event Service Categories — Phool Wala, Camera, Mandap Wala | ThreeventIndia</title>
+  <meta name="description" content="Explore ThreeventIndia's event service categories: flower decorators, wedding photographers &amp; videographers, and mandap decoration specialists.">
+  <meta name="author" content="ThreeventIndia">
+  <meta property="og:site_name" content="ThreeventIndia">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Event Service Categories | ThreeventIndia">
+  <meta property="og:description" content="Phool Wala, Camera and Mandap Wala — trusted professionals for weddings and celebrations.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/assets/css/global.css">
+  <link rel="stylesheet" href="/assets/css/form.css">
+  <link rel="stylesheet" href="/assets/css/categories.css">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="container-page site-header__bar">
+        <a href="/home/" class="logo" aria-label="ThreeventIndia home"><span class="logo__main">Threevent</span><span class="logo__accent">India</span></a>
+        <nav class="site-nav" aria-label="Main"><a href="/home/" class="site-nav__link">Home</a><a href="/categories/" class="site-nav__link" aria-current="page">Categories</a><a href="/contact/" class="site-nav__link">Contact Us</a></nav>
+        <div class="site-header__cta"><a href="/contact/" class="btn btn--charcoal btn--lg">Get In Touch</a></div>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+          <svg class="icon icon-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg><svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+      <div id="mobile-nav" class="mobile-nav" hidden>
+        <nav class="container-page mobile-nav__inner" aria-label="Mobile">
+          <a href="/home/" class="mobile-nav__link">Home</a><a href="/categories/" class="mobile-nav__link" aria-current="page">Categories</a><a href="/contact/" class="mobile-nav__link">Contact Us</a>
+          <a href="/contact/" class="btn btn--gold btn--xl mobile-nav__cta">Get In Touch</a>
+        </nav>
+      </div>
+    </header>
+    <main class="page-main">
+      <section class="cat-intro">
+        <div class="container-page">
+          <div class="section-heading section-heading--center">
+          <p class="eyebrow">Our Categories</p>
+          <h2 class="section-heading__title">Services crafted for every celebration</h2>
+          <span class="gold-rule"></span>
+          <p class="section-heading__text">Explore our service categories and find trusted professionals for your wedding, festival or family event.</p>
+        </div>
+          <form class="cat-filter" id="cat-filter" role="search" aria-label="Search and filter categories" onsubmit="return false">
+            <div class="cat-filter__search">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input id="cat-search" type="search" class="field__control cat-filter__input" placeholder="Search a category or service, e.g. garlands, drone, mandap" autocomplete="off" aria-label="Search categories and services">
+            </div>
+            <div class="cat-filter__row">
+              <div class="field">
+                <label for="cat-area" class="field__label">Area</label>
+                <select id="cat-area" class="field__control"><option value="">All areas</option><option value="north">North India</option><option value="south">South India</option><option value="east">East India</option><option value="west">West India</option><option value="central">Central India</option><option value="north-east">North-East India</option></select>
+              </div>
+              <div class="field">
+                <label for="cat-budget" class="field__label">Budget</label>
+                <select id="cat-budget" class="field__control"><option value="">Any budget</option><option value="b1">Under ₹25,000</option><option value="b2">₹25,000 – ₹50,000</option><option value="b3">₹50,000 – ₹1,00,000</option><option value="b4">₹1,00,000 – ₹2,50,000</option><option value="b5">Above ₹2,50,000</option></select>
+              </div>
+              <button type="button" id="cat-clear" class="btn btn--line btn--xl cat-filter__clear" hidden>Clear filters</button>
+            </div>
+            <p id="cat-count" class="cat-filter__count" aria-live="polite"></p>
+          </form>
+          <nav class="cat-jump" aria-label="Jump to category"><a href="#beauty-makeup" class="cat-jump__link" data-slug="beauty-makeup">Beauty &amp; Makeup</a><a href="#music-entertainment" class="cat-jump__link" data-slug="music-entertainment">Music &amp; Entertainment</a><a href="#photography-videography" class="cat-jump__link" data-slug="photography-videography">Photography &amp; Videography</a><a href="#decoration-event-styling" class="cat-jump__link" data-slug="decoration-event-styling">Decoration &amp; Event Styling</a><a href="#food-catering" class="cat-jump__link" data-slug="food-catering">Food &amp; Catering Services</a><a href="#wedding-special" class="cat-jump__link" data-slug="wedding-special">Wedding Special</a><a href="#rental-services" class="cat-jump__link" data-slug="rental-services">Rental Services</a><a href="#event-staff" class="cat-jump__link" data-slug="event-staff">Event Staff</a><a href="#transport" class="cat-jump__link" data-slug="transport">Transport</a><a href="#venue-hotels" class="cat-jump__link" data-slug="venue-hotels">Venue and Hotels</a><a href="#creative-other-services" class="cat-jump__link" data-slug="creative-other-services">Creative &amp; Other Services</a><a href="#event-management-company" class="cat-jump__link" data-slug="event-management-company">Event Management Company</a></nav>
+        </div>
+      </section>
+
+      <section class="cat-list">
+        <div class="container-page cat-list__inner">
+          <article id="beauty-makeup" class="cat-item" data-name="Beauty &amp; Makeup" data-tagline="Makeup, hair &amp; styling">
+            <div class="cat-item__media">
+              <div class="cat-item__placeholder" role="img" aria-label="Beauty &amp; Makeup image placeholder">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+                <span>Image coming soon</span>
+              </div>
+              <span class="cat-item__number">01</span>
+            </div>
+            <div class="cat-item__body">
+              <p class="eyebrow">Makeup, hair &amp; styling</p>
+              <h2 class="cat-item__title">Beauty &amp; Makeup</h2>
+              <span class="gold-rule"></span>
+              <p class="cat-item__text">Bridal and party makeup artists, hair stylists, mehendi and nail artists — everything to look your best on the big day.</p>
+              <ul class="cat-item__highlights cat-item__highlights--services"><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Makeup Artist</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Bridal Makeup Artist</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Hair stylist</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords="mehendi henna"><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Mehandi artist</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Nail artist</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Saree draping artist</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Groom makeup artist</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords="salon parlour"><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Beauty saloon</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Skin Care &amp; Facial Services</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Tattoo &amp; Temporary Body Art</li></ul>
+              <a href="/contact/?service=beauty-makeup" class="btn btn--charcoal btn--xl cat-item__cta">Enquire Now <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+          </article>
+          <article id="music-entertainment" class="cat-item cat-item--reversed" data-name="Music &amp; Entertainment" data-tagline="Music, DJs &amp; performers">
+            <div class="cat-item__media">
+              <div class="cat-item__placeholder" role="img" aria-label="Music &amp; Entertainment image placeholder">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+                <span>Image coming soon</span>
+              </div>
+              <span class="cat-item__number">02</span>
+            </div>
+            <div class="cat-item__body">
+              <p class="eyebrow">Music, DJs &amp; performers</p>
+              <h2 class="cat-item__title">Music &amp; Entertainment</h2>
+              <span class="gold-rule"></span>
+              <p class="cat-item__text">Live music, DJs, singers, dancers and hosts to bring energy and rhythm to every celebration.</p>
+              <ul class="cat-item__highlights cat-item__highlights--services"><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords="bollywood music classical music maharashtrian music"><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Live Music &amp; Musical Performances</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords="wedding djs party djs punjabi djs"><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>DJ Artist</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Sound System Provider</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Singer</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords="live band dhol tasha pathak"><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Traditional &amp; Cultural</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords="anchor emcee"><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Hosting</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords="solo dance group dance lavani"><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Dance &amp; Choreography</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Kid’s Entertainment, Magician &amp; Mascot Costume</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Comedian</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Celebrity Performance</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords="bhajan kawali qawwali"><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Classical</li></ul>
+              <a href="/contact/?service=music-entertainment" class="btn btn--charcoal btn--xl cat-item__cta">Enquire Now <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+          </article>
+          <article id="photography-videography" class="cat-item" data-name="Photography &amp; Videography" data-tagline="Photographers &amp; filmmakers">
+            <div class="cat-item__media">
+              <div class="cat-item__placeholder" role="img" aria-label="Photography &amp; Videography image placeholder">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+                <span>Image coming soon</span>
+              </div>
+              <span class="cat-item__number">03</span>
+            </div>
+            <div class="cat-item__body">
+              <p class="eyebrow">Photographers &amp; filmmakers</p>
+              <h2 class="cat-item__title">Photography &amp; Videography</h2>
+              <span class="gold-rule"></span>
+              <p class="cat-item__text">Photographers, videographers and drone specialists who capture every moment beautifully.</p>
+              <ul class="cat-item__highlights cat-item__highlights--services"><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Photography</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Videography &amp; Cinematography</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Fashion &amp; Model Photography</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Drone &amp; Aerial Photography/Videography</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Photo Editing, Video Editing &amp; Album Services</li></ul>
+              <a href="/contact/?service=photography-videography" class="btn btn--charcoal btn--xl cat-item__cta">Enquire Now <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+          </article>
+          <article id="decoration-event-styling" class="cat-item cat-item--reversed" data-name="Decoration &amp; Event Styling" data-tagline="Decor &amp; event styling">
+            <div class="cat-item__media">
+              <div class="cat-item__placeholder" role="img" aria-label="Decoration &amp; Event Styling image placeholder">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+                <span>Image coming soon</span>
+              </div>
+              <span class="cat-item__number">04</span>
+            </div>
+            <div class="cat-item__body">
+              <p class="eyebrow">Decor &amp; event styling</p>
+              <h2 class="cat-item__title">Decoration &amp; Event Styling</h2>
+              <span class="gold-rule"></span>
+              <p class="cat-item__text">Floral, theme-based and custom decoration for weddings, birthdays, corporate and festive events.</p>
+              <ul class="cat-item__highlights cat-item__highlights--services"><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Wedding Decoration</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Birthday Party Decoration</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Baby Shower &amp; Naming Ceremony Decoration</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Corporate Event Decoration</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Cultural &amp; Religious Festival Decoration</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Balloon Decoration</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords="flowers phool"><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Floral &amp; Natural Decoration</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Stage &amp; Entrance Decoration</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Lighting Decoration</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Table, Seating &amp; Furniture Decoration</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Theme based &amp; customize Decoration</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Exhibition, Stall &amp; Display Decoration</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Home/Office Decoration</li></ul>
+              <a href="/contact/?service=decoration-event-styling" class="btn btn--charcoal btn--xl cat-item__cta">Enquire Now <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+          </article>
+          <article id="food-catering" class="cat-item" data-name="Food &amp; Catering Services" data-tagline="Catering &amp; food counters">
+            <div class="cat-item__media">
+              <div class="cat-item__placeholder" role="img" aria-label="Food &amp; Catering Services image placeholder">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+                <span>Image coming soon</span>
+              </div>
+              <span class="cat-item__number">05</span>
+            </div>
+            <div class="cat-item__body">
+              <p class="eyebrow">Catering &amp; food counters</p>
+              <h2 class="cat-item__title">Food &amp; Catering Services</h2>
+              <span class="gold-rule"></span>
+              <p class="cat-item__text">Caterers, chefs, live counters and beverage services to keep every guest well fed.</p>
+              <ul class="cat-item__highlights cat-item__highlights--services"><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Catering</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Chef &amp; Cooking Services</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Water</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Live Food Counters</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Sweets, Desserts</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Bartender &amp; Mocktail Maker</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Street Food &amp; Food Stall Catering</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Juice Counter</li></ul>
+              <a href="/contact/?service=food-catering" class="btn btn--charcoal btn--xl cat-item__cta">Enquire Now <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+          </article>
+          <article id="wedding-special" class="cat-item cat-item--reversed" data-name="Wedding Special" data-tagline="Wedding essentials">
+            <div class="cat-item__media">
+              <div class="cat-item__placeholder" role="img" aria-label="Wedding Special image placeholder">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+                <span>Image coming soon</span>
+              </div>
+              <span class="cat-item__number">06</span>
+            </div>
+            <div class="cat-item__body">
+              <p class="eyebrow">Wedding essentials</p>
+              <h2 class="cat-item__title">Wedding Special</h2>
+              <span class="gold-rule"></span>
+              <p class="cat-item__text">Planners, pandits, invitations, wedding wear and accessories — everything specific to the wedding.</p>
+              <ul class="cat-item__highlights cat-item__highlights--services"><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Wedding Planner/Coordinator</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Pandit/Pujari</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords="cards"><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Wedding Invitation &amp; Printing Services</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Bridal Wear Shop</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Groom Wear Shop</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Bridal &amp; Groom Accessories Provider</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Bride &amp; Groom Entry Services</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Wedding Gifts &amp; Return Gifts</li></ul>
+              <a href="/contact/?service=wedding-special" class="btn btn--charcoal btn--xl cat-item__cta">Enquire Now <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+          </article>
+          <article id="rental-services" class="cat-item" data-name="Rental Services" data-tagline="Event rentals">
+            <div class="cat-item__media">
+              <div class="cat-item__placeholder" role="img" aria-label="Rental Services image placeholder">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+                <span>Image coming soon</span>
+              </div>
+              <span class="cat-item__number">07</span>
+            </div>
+            <div class="cat-item__body">
+              <p class="eyebrow">Event rentals</p>
+              <h2 class="cat-item__title">Rental Services</h2>
+              <span class="gold-rule"></span>
+              <p class="cat-item__text">Furniture, lighting, screens, props and equipment on rent, so you get the setup without the cost of buying.</p>
+              <ul class="cat-item__highlights cat-item__highlights--services"><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Sofa, Chair, Table &amp; Furniture Rental Services</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Lighting Rental Provider</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>LED Screen, Display &amp; Projector Rental</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Decoration Material &amp; Props Rental</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Catering Equipment Rental</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Photography &amp; Videography Equipment Rental</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Wedding Clothing &amp; Costume Rental</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Jewellery &amp; Accessories Rental</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Vehicle Rental Services</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Generator &amp; Electrical Equipment Rental</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords="ac cooler"><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Air Conditioning &amp; Cooling Equipment Rental</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Exhibition &amp; Stall Equipment Rental</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Kids' Entertainment &amp; Activity Equipment Rental</li></ul>
+              <a href="/contact/?service=rental-services" class="btn btn--charcoal btn--xl cat-item__cta">Enquire Now <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+          </article>
+          <article id="event-staff" class="cat-item cat-item--reversed" data-name="Event Staff" data-tagline="Event crew &amp; security">
+            <div class="cat-item__media">
+              <div class="cat-item__placeholder" role="img" aria-label="Event Staff image placeholder">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+                <span>Image coming soon</span>
+              </div>
+              <span class="cat-item__number">08</span>
+            </div>
+            <div class="cat-item__body">
+              <p class="eyebrow">Event crew &amp; security</p>
+              <h2 class="cat-item__title">Event Staff</h2>
+              <span class="gold-rule"></span>
+              <p class="cat-item__text">Managers, security, hospitality and helpers to run your event smoothly.</p>
+              <ul class="cat-item__highlights cat-item__highlights--services"><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Event Manager</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Bouncers</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Security</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Housekeeping Staff</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Event Helpers</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Hospitality Staff</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Parking/Valet Attendant Staff</li></ul>
+              <a href="/contact/?service=event-staff" class="btn btn--charcoal btn--xl cat-item__cta">Enquire Now <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+          </article>
+          <article id="transport" class="cat-item" data-name="Transport" data-tagline="Cars &amp; vehicles">
+            <div class="cat-item__media">
+              <div class="cat-item__placeholder" role="img" aria-label="Transport image placeholder">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+                <span>Image coming soon</span>
+              </div>
+              <span class="cat-item__number">09</span>
+            </div>
+            <div class="cat-item__body">
+              <p class="eyebrow">Cars &amp; vehicles</p>
+              <h2 class="cat-item__title">Transport</h2>
+              <span class="gold-rule"></span>
+              <p class="cat-item__text">Luxury cars, vintage cars and vehicles for baraat, guest travel and grand entries.</p>
+              <ul class="cat-item__highlights cat-item__highlights--services"><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Luxury Cars Provider</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Vintage Car Provider</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Vehicle Provider</li></ul>
+              <a href="/contact/?service=transport" class="btn btn--charcoal btn--xl cat-item__cta">Enquire Now <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+          </article>
+          <article id="venue-hotels" class="cat-item cat-item--reversed" data-name="Venue and Hotels" data-tagline="Halls, resorts &amp; lawns">
+            <div class="cat-item__media">
+              <div class="cat-item__placeholder" role="img" aria-label="Venue and Hotels image placeholder">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+                <span>Image coming soon</span>
+              </div>
+              <span class="cat-item__number">10</span>
+            </div>
+            <div class="cat-item__body">
+              <p class="eyebrow">Halls, resorts &amp; lawns</p>
+              <h2 class="cat-item__title">Venue and Hotels</h2>
+              <span class="gold-rule"></span>
+              <p class="cat-item__text">Marriage halls, banquets, resorts, lawns and private venues for events of every size.</p>
+              <ul class="cat-item__highlights cat-item__highlights--services"><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Marriage Halls &amp; Wedding Venues</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Banquet Halls</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Resorts &amp; Destination Wedding Venues</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Lawns &amp; Outdoor Wedding Venues</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Farmhouses &amp; Private Properties</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Corporate Meeting &amp; Conference Venues</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Restaurants, Cafes &amp; Lounges</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Clubs &amp; Party Venues</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Birthday &amp; Private Party Venues</li></ul>
+              <a href="/contact/?service=venue-hotels" class="btn btn--charcoal btn--xl cat-item__cta">Enquire Now <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+          </article>
+          <article id="creative-other-services" class="cat-item" data-name="Creative &amp; Other Services" data-tagline="Creative &amp; custom services">
+            <div class="cat-item__media">
+              <div class="cat-item__placeholder" role="img" aria-label="Creative &amp; Other Services image placeholder">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+                <span>Image coming soon</span>
+              </div>
+              <span class="cat-item__number">11</span>
+            </div>
+            <div class="cat-item__body">
+              <p class="eyebrow">Creative &amp; custom services</p>
+              <h2 class="cat-item__title">Creative &amp; Other Services</h2>
+              <span class="gold-rule"></span>
+              <p class="cat-item__text">Printing, design, live art, gift hampers, fireworks and creative services for the finishing touches.</p>
+              <ul class="cat-item__highlights cat-item__highlights--services"><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Flex Banner Printing</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Graphic Designer</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Tattoo Artist</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Face Painter</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Customised Gift Hamper Maker</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords="crackers"><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Fireworks provider</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords="idol ganpati"><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Murtiwala</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Live Art &amp; Creative Artists</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Painter/Sketch artist</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Calligraphy &amp; Handwriting Services</li><li class="svc-item" data-areas="north south east west central north-east" data-budgets="b1 b2 b3 b4 b5" data-keywords=""><span class="cat-item__tick"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Cultural &amp; Traditional Creative Services</li></ul>
+              <a href="/contact/?service=creative-other-services" class="btn btn--charcoal btn--xl cat-item__cta">Enquire Now <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+          </article>
+          <article id="event-management-company" class="cat-item cat-item--reversed" data-name="Event Management Company" data-tagline="End-to-end planning">
+            <div class="cat-item__media">
+              <div class="cat-item__placeholder" role="img" aria-label="Event Management Company image placeholder">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+                <span>Image coming soon</span>
+              </div>
+              <span class="cat-item__number">12</span>
+            </div>
+            <div class="cat-item__body">
+              <p class="eyebrow">End-to-end planning</p>
+              <h2 class="cat-item__title">Event Management Company</h2>
+              <span class="gold-rule"></span>
+              <p class="cat-item__text">Full-service event management companies who plan, coordinate and deliver your event from start to finish.</p>
+              
+              <a href="/contact/?service=event-management-company" class="btn btn--charcoal btn--xl cat-item__cta">Enquire Now <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            </div>
+          </article>
+          <div id="cat-empty" class="cat-empty" hidden>
+            <h2 class="cat-empty__title">No matching services found</h2>
+            <p class="cat-empty__text">Try a different search or clear the filters.</p>
+            <button type="button" id="cat-empty-clear" class="btn btn--charcoal btn--xl">Clear filters</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="cat-cta">
+        <div class="container-page cat-cta__inner">
+          <div>
+            <p class="eyebrow eyebrow--gold">Need help choosing?</p>
+            <h2 class="cat-cta__title">Tell us about your event — we'll guide you.</h2>
+          </div>
+          <a href="/contact/" class="btn btn--hero btn--xl">Get In Touch</a>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container-page site-footer__grid">
+        <div>
+          <a href="/home/" class="logo logo--light" aria-label="ThreeventIndia home"><span class="logo__main">Threevent</span><span class="logo__accent">India</span></a>
+          <p class="site-footer__about">Connecting families with trusted flower decorators, photographers and mandap specialists — so every celebration feels effortless and extraordinary.</p>
+        </div>
+        <div>
+          <h3 class="eyebrow eyebrow--gold">Quick Links</h3>
+          <ul class="site-footer__list">
+            <li><a href="/home/">Home</a></li>
+            <li><a href="/categories/">Categories</a></li>
+            <li><a href="/contact/">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="eyebrow eyebrow--gold">Categories</h3>
+          <ul class="site-footer__list"><li><a href="/categories/#phool-wala">Phool Wala</a></li><li><a href="/categories/#camera">Camera</a></li><li><a href="/categories/#mandap-wala">Mandap Wala</a></li></ul>
+        </div>
+        <div>
+          <h3 class="eyebrow eyebrow--gold">Get In Touch</h3>
+          <ul class="site-footer__list site-footer__list--contact">
+            <li class="site-footer__contact-item"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg><a href="tel:+919876543210">+91 98765 43210</a></li>
+            <li class="site-footer__contact-item"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg><a href="mailto:hello@threeventindia.com">hello@threeventindia.com</a></li>
+            <li class="site-footer__contact-item"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg><span>Your office address, City, State – PIN</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <div class="container-page site-footer__bottom-inner">
+          <p>© <span id="year">2026</span> ThreeventIndia. All rights reserved.</p>
+          <p>Crafted for celebrations across India.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script src="/assets/js/global.js" defer></script>
+  <script src="/assets/js/categories.js" defer></script>
+</body>
+</html>

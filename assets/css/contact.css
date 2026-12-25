@@ -1,0 +1,122 @@
+/* Contact page */
+.contact-intro {
+  background: var(--ivory);
+  padding-block: 5rem;
+}
+
+.contact-intro__inner {
+  max-width: 48rem;
+  text-align: center;
+}
+
+.contact-intro__title {
+  margin-top: 1rem;
+  font-size: 3rem;
+  line-height: 1.05;
+  color: var(--foreground);
+}
+
+.contact-intro__title em {
+  color: var(--gold-deep);
+}
+
+.contact-intro .gold-rule {
+  margin-top: 1.5rem;
+}
+
+.contact-intro__text {
+  margin-top: 1.5rem;
+  font-size: 1.125rem;
+  line-height: 1.625;
+  color: var(--muted-foreground);
+}
+
+.contact-body {
+  padding-block: 4rem;
+}
+
+.contact-body__grid {
+  display: grid;
+  gap: 3rem;
+}
+
+.contact-info__title {
+  font-size: 1.875rem;
+  line-height: 2.25rem;
+  color: var(--foreground);
+}
+
+.contact-info__text {
+  margin-top: 1rem;
+  color: var(--muted-foreground);
+}
+
+.contact-list {
+  margin-top: 2.5rem;
+  border-block: 1px solid var(--border);
+}
+
+.contact-list > li + li {
+  border-top: 1px solid var(--border);
+}
+
+.contact-list li {
+  display: flex;
+  gap: 1.25rem;
+  padding-block: 1.5rem;
+}
+
+.contact-list__icon {
+  display: flex;
+  height: 2.75rem;
+  width: 2.75rem;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background: var(--gold-soft);
+}
+
+.contact-list__icon .icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  stroke-width: 1.5;
+  color: var(--gold-deep);
+}
+
+.contact-list__value {
+  margin-top: 0.25rem;
+  display: block;
+  color: var(--foreground);
+}
+
+a.contact-list__value {
+  transition: color 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+a.contact-list__value:hover {
+  color: var(--gold-deep);
+}
+
+@media (min-width: 48rem) {
+  .contact-intro {
+    padding-block: 6rem;
+  }
+  .contact-intro__title {
+    font-size: 3.75rem;
+  }
+  .contact-body {
+    padding-block: 6rem;
+  }
+  .contact-info__title {
+    font-size: 2.25rem;
+    line-height: 2.5rem;
+  }
+}
+
+@media (min-width: 64rem) {
+  .contact-body__grid {
+    grid-template-columns: 1fr 1.6fr;
+    gap: 4rem;
+  }
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Vendors | ThreeventIndia Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/assets/css/global.css">
+  <link rel="stylesheet" href="/assets/css/form.css">
+  <link rel="stylesheet" href="/assets/css/admin.css">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+</head>
+<body class="admin">
+  <div class="admin-shell">
+    <aside class="admin-side" aria-label="Admin navigation">
+      <div class="admin-side__brand">
+        <a href="/admin/vendors/" class="logo logo--light" aria-label="ThreeventIndia admin"><span class="logo__main">Threevent</span><span class="logo__accent">India</span></a>
+        <p class="eyebrow eyebrow--gold admin-side__tag">Admin Panel</p>
+      </div>
+      <nav class="admin-nav">
+        <a href="/admin/vendors/" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Vendors</a>
+        <a href="/admin/categories/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg>Categories</a>
+      </nav>
+      <div class="admin-side__foot">
+        <a href="/home/" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>View website</a>
+        <button type="button" id="admin-reset"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg>Reset demo data</button>
+      </div>
+    </aside>
+    <div class="admin-main">
+      <header class="admin-top">
+        <div class="admin-top__left">
+          <button type="button" id="admin-nav-toggle" class="admin-nav-toggle" aria-label="Toggle menu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg></button>
+          <h1 class="admin-top__title">Vendors</h1>
+        </div>
+        <button type="button" id="add-open" class="btn btn--charcoal btn--lg"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg>Add vendor</button>
+      </header>
+      <main class="admin-content">
+        <div id="admin-stats" class="stats"></div>
+        <section class="panel">
+          <div class="toolbar">
+            <div class="field field--grow">
+              <label class="field__label" for="f-search">Search</label>
+              <input id="f-search" type="search" class="field__control" placeholder="Vendor, category or area" autocomplete="off">
+            </div>
+            <div class="field"><label class="field__label" for="f-category">Category</label><select id="f-category" class="field__control"></select></div>
+            <div class="field"><label class="field__label" for="f-area">Area</label><select id="f-area" class="field__control"></select></div>
+            <div class="field"><label class="field__label" for="f-status">Status</label>
+              <select id="f-status" class="field__control"><option value="">All</option><option value="active">Active</option><option value="disabled">Disabled</option></select></div>
+            <div class="field"><label class="field__label" for="f-sort">Sort by</label>
+              <select id="f-sort" class="field__control"><option value="name">Name A–Z</option><option value="rating-desc">Rating: high to low</option><option value="rating-asc">Rating: low to high</option></select></div>
+            <button type="button" id="f-clear" class="btn btn--line btn--lg">Clear</button>
+          </div>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Vendor</th><th>Category</th><th>Area</th><th>Rating</th><th>Status</th><th class="col-action">Enabled</th></tr></thead>
+              <tbody id="vendor-rows"></tbody>
+            </table>
+          </div>
+          <p id="v-count" class="table-foot" aria-live="polite"></p>
+        </section>
+
+        <dialog id="add-dialog" class="modal">
+          <form id="add-form" novalidate>
+            <div class="modal__body">
+              <h2 class="modal__title">Add vendor</h2>
+              <div class="modal__fields">
+                <div class="field"><label class="field__label" for="av-name">Vendor name</label><input id="av-name" class="field__control" autocomplete="off"><p id="av-name-error" class="field__error" role="alert"></p></div>
+                <div class="field"><label class="field__label" for="av-category">Category</label><select id="av-category" class="field__control"></select></div>
+                <div class="field"><label class="field__label" for="av-area">Area</label><select id="av-area" class="field__control"></select></div>
+                <div class="field"><label class="field__label" for="av-rating">Rating (0–5)</label><input id="av-rating" type="number" min="0" max="5" step="0.1" value="4.0" class="field__control"><p id="av-rating-error" class="field__error" role="alert"></p></div>
+                <div class="field"><label class="field__label" for="av-phone">Phone (optional)</label><input id="av-phone" type="tel" class="field__control"></div>
+              </div>
+            </div>
+            <div class="modal__actions">
+              <button type="button" id="add-cancel" class="btn btn--line btn--lg">Cancel</button>
+              <button type="submit" class="btn btn--charcoal btn--lg">Add vendor</button>
+            </div>
+          </form>
+        </dialog>
+      </main>
+    </div>
+  </div>
+  <script src="/assets/js/admin-core.js" defer></script>
+  <script src="/assets/js/admin-vendors.js" defer></script>
+</body>
+</html>
