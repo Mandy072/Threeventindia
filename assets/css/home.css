@@ -671,6 +671,15 @@
   background: oklch(0.78 0.12 68);
 }
 
+.intro__p--flower {
+  width: var(--fs);
+  height: var(--fs);
+  border-radius: 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg fill='%23d41f2f'%3E%3Cellipse cx='20' cy='9' rx='7' ry='9'/%3E%3Cellipse cx='20' cy='9' rx='7' ry='9' transform='rotate(72 20 20)'/%3E%3Cellipse cx='20' cy='9' rx='7' ry='9' transform='rotate(144 20 20)'/%3E%3Cellipse cx='20' cy='9' rx='7' ry='9' transform='rotate(216 20 20)'/%3E%3Cellipse cx='20' cy='9' rx='7' ry='9' transform='rotate(288 20 20)'/%3E%3C/g%3E%3Ccircle cx='20' cy='20' r='5' fill='%23ffd34d'/%3E%3Ccircle cx='20' cy='20' r='5' fill='none' stroke='%238f0f1c' stroke-width='1.5'/%3E%3C/svg%3E") center / contain no-repeat;
+  box-shadow: none;
+  filter: drop-shadow(0 2px 4px rgba(150, 10, 25, 0.35));
+}
+
 .intro__content {
   position: relative;
   display: flex;

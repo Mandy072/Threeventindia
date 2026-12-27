@@ -38,7 +38,6 @@
       <div class="intro__rule"><span></span><i></i><span></span></div>
       <p class="intro__tag">Making every celebration extraordinary</p>
     </div>
-    <div class="intro__meter"><span class="intro__count" id="intro-count">000</span><span class="intro__bar"><b id="intro-bar"></b></span></div>
   </div>
   <div class="page-shell">
     <header class="site-header">
@@ -316,17 +315,19 @@
   if(!reduce){for(var i=0;i<34;i++){var p=document.createElement("span");
     p.className="intro__p"+(i%3===0?" intro__p--petal":"");
     p.style.cssText="--x:"+(Math.random()*100).toFixed(1)+"%;--s:"+(4+Math.random()*9).toFixed(1)+"px;--d:"+(6+Math.random()*6).toFixed(1)+"s;--t:"+(Math.random()*3).toFixed(2)+"s;--dx:"+((Math.random()*160-80)|0)+"px;--r:"+((Math.random()*540-270)|0)+"deg";
-    box.appendChild(p);}}
-  var count=document.getElementById("intro-count"),bar=document.getElementById("intro-bar");
+    box.appendChild(p);}
+    for(var j=0;j<18;j++){var f=document.createElement("span");
+    f.className="intro__p intro__p--flower";
+    f.style.cssText="--x:"+(Math.random()*100).toFixed(1)+"%;--fs:"+(18+Math.random()*22).toFixed(0)+"px;--d:"+(3.2+Math.random()*2).toFixed(1)+"s;--t:"+(Math.random()*0.6).toFixed(2)+"s;--dx:"+((Math.random()*120-60)|0)+"px;--r:"+((Math.random()*360-180)|0)+"deg";
+    box.appendChild(f);}}
   var total=reduce?500:3600,t0=performance.now(),finished=false,raf;
   var done=function(){if(finished)return;finished=true;cancelAnimationFrame(raf);
-    count.textContent="100";bar.style.width="100%";
     el.classList.add("is-leaving");
     setTimeout(function(){d.classList.remove("intro-lock");d.classList.add("intro-done");},reduce?0:350);
     try{sessionStorage.setItem("tv-intro","1")}catch(e){}
     setTimeout(function(){el.remove()},reduce?400:1700)};
   var tick=function(now){var k=Math.min(1,(now-t0)/total),e=1-Math.pow(1-k,2.2);
-    var v=Math.round(e*100);count.textContent=String(v).padStart(3,"0");bar.style.width=v+"%";
+    
     if(k<1)raf=requestAnimationFrame(tick);else done();};
   raf=requestAnimationFrame(tick);
   el.addEventListener("click",done);})();
